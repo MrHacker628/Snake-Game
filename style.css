@@ -1,0 +1,20 @@
+/* Remove default spacing browsers add */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0a0a0a;   /* almost black */
+  display: flex;
+  justify-content: center;     /* center left to right */
+  align-items: center;         /* center top to bottom */
+  height: 100vh;               /* 100vh = full screen height */
+}
+
+/* Style the game screen */
+canvas {
+  border: 3px solid #00ff88;   /* neon green border */
+  background-color: #111;      /* dark grey inside the game */
+}
