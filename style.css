@@ -15,6 +15,6 @@ body {
 
 /* Style the game screen */
 canvas {
-  border: 3px solid #00ff88;   /* neon green border */
+  border: 3px solid #2bff00;   /* neon green border */
   background-color: #111;      /* dark grey inside the game */
 }

@@ -291,9 +291,9 @@ function drawSnake() {
         // index 0 = head → make it brighter green
         // rest = body → slightly darker green
         if (index === 0) {
-            drawCell(segment.x, segment.y, '#00ff88');  // bright = head
+            drawCell(segment.x, segment.y, '#ff0000');  // bright = head
         } else {
-            drawCell(segment.x, segment.y, '#00aa55');  // darker = body
+            drawCell(segment.x, segment.y, '#aa0000');  // darker = body
         }
 
     });
